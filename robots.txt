@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://needleemissarygutter.github.io/baldur-s-gate-3-mod-manager/sitemap.xml
